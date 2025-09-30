@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BK Birla College - Timetable Portal</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px 0;
+            background-color: #f0f4f8;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .main-container {
+            text-align: center;
+            background: white;
+            padding: 40px 50px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+            width: 90%;
+        }
+        .logo {
+            font-size: 2em;
+            font-weight: bold;
+            color: #fff;
+            background-color: #0056b3;
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            margin: 0 auto 20px auto;
+        }
+        .college-name { font-size: 2em; font-weight: 600; color: #333; }
+        .department { font-size: 1.2em; color: #555; margin-bottom: 25px; }
+        .quote-box { font-style: italic; color: #666; margin: 25px 0; padding: 15px; border-left: 4px solid #007bff; background-color: #f8f9fa; }
+        .notice { background: #fffbe6; border: 1px solid #ffe58f; padding: 15px; border-radius: 8px; margin: 25px 0; font-weight: 500; color: #8a6d3b; }
+        .portal-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        .portal-card {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 10px;
+            padding: 30px;
+            width: 250px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .portal-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+        .portal-card h2 { margin-top: 0; color: #007bff; }
+        .portal-card p { color: #666; font-size: 0.9em; margin-bottom: 25px; }
+        .btn {
+            display: inline-block;
+            background-color: #007bff;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 1em;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .btn:hover { background-color: #0056b3; }
+        .footer { margin-top: 40px; font-size: 0.9em; color: #888; }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="logo">BKB</div>
+        <div class="college-name">BK Birla College, Kalyan</div>
+        <div class="department">AI Timetable System</div>
+        
+        <div class="quote-box">"The future belongs to those who believe in the beauty of their dreams." <br>- Eleanor Roosevelt</div>
+        <div class="notice"><strong>Important Notice:</strong> As per university guidelines, a minimum of **75% attendance** is mandatory in all subjects to be eligible for examinations.</div>
+
+        <div class="portal-container">
+            <div class="portal-card">
+                <h2>Faculty Portal</h2>
+                <p>Login to generate and publish the weekly timetable.</p>
+                <a href="/admin" class="btn">Faculty Login &rarr;</a>
+            </div>
+            <div class="portal-card">
+                <h2>Student Portal</h2>
+                <p>View the latest published weekly timetable for all departments.</p>
+                <a href="/timetable" class="btn">View Timetable &rarr;</a>
+            </div>
+        </div>
+        
+        <div class="footer">&copy; 2025 BK Birla College, Kalyan.</div>
+    </div>
+</body>
+</html>
+
